@@ -9,6 +9,12 @@ This project is a Streamlit web application for visualizing and exploring runnin
 - **Data Visualization:** Plots key metrics such as pace, heart rate, elevation, and route maps.
 - **Modular Code:** Organized for easy extension and adaptation to other activity data or visualization needs.
 
+## Live Demo
+
+Check out the live demo of this Streamlit app here:
+
+[fit-file-data-explorer Streamlit App](https://fit-file-data-explorer-nhb2s8klwvjdsfiq9tvs9n.streamlit.app/)
+
 ## Project Structure
 
 ```
