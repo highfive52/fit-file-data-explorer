@@ -45,9 +45,15 @@ def main():
     fitfile, fit_filename = get_fitfile()
     st.write(f"**Loaded file:** {fit_filename}")
 
-    # Get file size in bytes
-    fit_file_path = os.path.join(os.path.dirname(__file__), "..", "data", fit_filename)
-    file_size = os.path.getsize(fit_file_path)
+    # Get file size in bytes (Streamlit Cloud compatible)
+    file_size = None
+    if hasattr(fitfile._file, "size"):
+        file_size = fitfile._file.size
+    else:
+        try:
+            file_size = len(fitfile._file.getvalue())
+        except Exception:
+            file_size = 0
 
     # Get total number of records (all messages)
     total_records = sum(1 for _ in fitfile.get_messages())
