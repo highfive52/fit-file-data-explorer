@@ -131,3 +131,7 @@ cython_debug/
 
 # Miscellaneous
 data/
+.vscode/
+docs/
+skills/
+src/print_fit_schema.py
